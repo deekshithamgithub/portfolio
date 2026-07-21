@@ -227,11 +227,16 @@ export default function Portfolio() {
         </h2>
 
         <p className="mt-6 text-xl text-gray-400 max-w-2xl">
+<<<<<<< HEAD
           {/* Software Developer passionate about building scalable web applications
           and solving real-world problems. */}
           Aspiring Software Engineer passionate about building scalable
           software, solving complex problems, and creating impactful
           applications using Java, DSA, and full-stack web technologies.
+=======
+          Software Developer passionate about building scalable web applications
+          and solving real-world problems.
+>>>>>>> aa3068e (Update project with latest changes)
         </p>
 
         <div className="mt-8 flex gap-4">
@@ -328,6 +333,10 @@ export default function Portfolio() {
             </p>
 
             <div className="mt-6 flex gap-4">
+<<<<<<< HEAD
+=======
+
+>>>>>>> aa3068e (Update project with latest changes)
               <a
                 href="https://github.com/deekshithamgithub/eaos-governance-sandbox.git"
                 target="_blank"
