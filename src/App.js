@@ -228,15 +228,21 @@ export default function Portfolio() {
 
         <p className="mt-6 text-xl text-gray-400 max-w-2xl">
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 0921c4e (Updated portfolio)
           {/* Software Developer passionate about building scalable web applications
           and solving real-world problems. */}
           Aspiring Software Engineer passionate about building scalable
           software, solving complex problems, and creating impactful
           applications using Java, DSA, and full-stack web technologies.
+<<<<<<< HEAD
 =======
           Software Developer passionate about building scalable web applications
           and solving real-world problems.
 >>>>>>> aa3068e (Update project with latest changes)
+=======
+>>>>>>> 0921c4e (Updated portfolio)
         </p>
 
         <div className="mt-8 flex gap-4">
@@ -289,6 +295,40 @@ export default function Portfolio() {
           {/* Project 1 */}
           <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
             <h4 className="text-2xl font-bold mb-3">
+              CodeGuardian AI – Intelligent Code Quality & Security Auditor
+            </h4>
+
+            <p className="text-gray-400 leading-7">
+              Developed an AI-powered code auditing platform that detects bugs,
+              code quality issues, and security vulnerabilities in Python and
+              JavaScript.Integrated static analysis tools and Groq AI to
+              generate issue explanations and automated code fixes, with GitHub
+              repository scanning, scan history, and re-analysis features.
+              Deployed using Vercel, Render, and MongoDB Atlas.
+            </p>
+
+            <div className="mt-6 flex gap-4">
+              <a
+                href="https://code-guardian-ai-sage.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="bg-cyan-500 hover:bg-cyan-400 text-black px-4 py-2 rounded-lg font-medium transition"
+              >
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/deekshithamgithub/CodeGuardian-AI"
+                target="_blank"
+                rel="noreferrer"
+                className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded-lg hover:bg-cyan-400 hover:text-black transition"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
+            <h4 className="text-2xl font-bold mb-3">
               AI Agent Certification Lab
             </h4>
 
@@ -334,9 +374,12 @@ export default function Portfolio() {
 
             <div className="mt-6 flex gap-4">
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 
 >>>>>>> aa3068e (Update project with latest changes)
+=======
+>>>>>>> 0921c4e (Updated portfolio)
               <a
                 href="https://github.com/deekshithamgithub/eaos-governance-sandbox.git"
                 target="_blank"
