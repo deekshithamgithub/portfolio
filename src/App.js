@@ -227,10 +227,10 @@ export default function Portfolio() {
         </h2>
 
         <p className="mt-6 text-xl text-gray-400 max-w-2xl">
-  Aspiring Software Engineer passionate about building scalable
-  software, solving complex problems, and creating impactful
-  applications using Java, DSA, and full-stack web technologies.
-</p>
+          Aspiring Software Engineer passionate about building scalable
+          software, solving complex problems, and creating impactful
+          applications using Java, DSA, and full-stack web technologies.
+        </p>
 
         <div className="mt-8 flex gap-4">
           <a
@@ -316,6 +316,43 @@ export default function Portfolio() {
           </div>
           <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
             <h4 className="text-2xl font-bold mb-3">
+              CivicPulse AI — AI-Powered Geospatial Civic Issue & Municipal
+              Triage Platform
+            </h4>
+
+            <p className="text-gray-400 leading-7">
+              Architected and deployed a full-stack geospatial civic-tech
+              platform (Vercel & Render) using FastAPI, PostgreSQL/PostGIS, and
+              Leaflet to turn citizen street photos into geo-tagged reports with
+              live hazard heatmaps and GPS/EXIF location pinning.Integrated
+              Google Gemini Vision and Cloudinary to automate multi-modal photo
+              verification, issue categorization, severity triage, and
+              AI-generated executive municipal briefings for an administrative
+              resolution workflow.
+            </p>
+
+            <div className="mt-6 flex gap-4">
+              <a
+                href="https://civicpulse-ai-green-beta.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="bg-cyan-500 hover:bg-cyan-400 text-black px-4 py-2 rounded-lg font-medium transition"
+              >
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/deekshithamgithub/civicpulse-ai.git"
+                target="_blank"
+                rel="noreferrer"
+                className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded-lg hover:bg-cyan-400 hover:text-black transition"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
+            <h4 className="text-2xl font-bold mb-3">
               AI Agent Certification Lab
             </h4>
 
@@ -370,7 +407,7 @@ export default function Portfolio() {
               </a>
             </div>
           </div>
-          <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
+          {/* <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
             <h4 className="text-2xl font-bold mb-3">AiPharma-X</h4>
 
             <p className="text-gray-400 leading-7">
@@ -397,7 +434,7 @@ export default function Portfolio() {
                 GitHub
               </a>
             </div>
-          </div>
+          </div> */}
 
           {/* Project 2 */}
           <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
