@@ -315,6 +315,38 @@ export default function Portfolio() {
             </div>
           </div>
           <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
+            <h4 className="text-2xl font-bold mb-3">SkillBridge AI</h4>
+
+            <p className="text-gray-400 leading-7">
+              SkillBridge AI is a full-stack web app that analyzes a resume,
+              recommends roles from any field, and shows exactly which skills,
+              knowledge and tools each role needs. It combines real job-posting
+              data and the US Department of Labor's O*NET occupation database,
+              with accounts, progress tracking and an AI fallback for roles
+              outside the database.
+            </p>
+
+            <div className="mt-6 flex gap-4">
+              <a
+                href="https://skill-bridge-ai-ruby-ten.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                className="bg-cyan-500 hover:bg-cyan-400 text-black px-4 py-2 rounded-lg font-medium transition"
+              >
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/deekshithamgithub/SkillBridge-AI.git"
+                target="_blank"
+                rel="noreferrer"
+                className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded-lg hover:bg-cyan-400 hover:text-black transition"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
             <h4 className="text-2xl font-bold mb-3">
               CivicPulse AI — AI-Powered Geospatial Civic Issue & Municipal
               Triage Platform
