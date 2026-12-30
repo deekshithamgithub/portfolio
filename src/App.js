@@ -383,39 +383,7 @@ export default function Portfolio() {
               </a>
             </div>
           </div>
-          <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
-            <h4 className="text-2xl font-bold mb-3">
-              AI Agent Certification Lab
-            </h4>
-
-            <p className="text-gray-400 leading-7">
-              A full-stack web application delivering a self-paced AI agent
-              curriculum with user authentication, progress tracking, and
-              automated certification; designed a relational data model
-              (SQLAlchemy/SQLite) to persist per-user progress, quiz scores, and
-              certificates.
-            </p>
-
-            <div className="mt-6 flex gap-4">
-              <a
-                href="https://ai-agent-certification-lab.onrender.com/"
-                target="_blank"
-                rel="noreferrer"
-                className="bg-cyan-500 hover:bg-cyan-400 text-black px-4 py-2 rounded-lg font-medium transition"
-              >
-                Live Demo
-              </a>
-
-              <a
-                href="https://github.com/deekshithamgithub/ai_agent_certification_lab.git"
-                target="_blank"
-                rel="noreferrer"
-                className="border border-cyan-400 text-cyan-400 px-4 py-2 rounded-lg hover:bg-cyan-400 hover:text-black transition"
-              >
-                GitHub
-              </a>
-            </div>
-          </div>
+          
           <div className="bg-[#1e293b] p-7 rounded-3xl border border-gray-800 hover:-translate-y-2 hover:shadow-cyan-500/20 hover:shadow-2xl transition duration-300">
             <h4 className="text-2xl font-bold mb-3">
               EAOS Governance Framework Sandbox
